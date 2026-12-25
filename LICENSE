@@ -1,0 +1,44 @@
+Copyright (c) 2026 LaneLee20. All rights reserved.
+版权所有 (c) 2026 LaneLee20。保留所有权利。
+
+Repository: https://github.com/LaneLee20/yuedao-releases
+SPDX-License-Identifier: LicenseRef-LaneLee20-Proprietary
+
+This repository is the official update channel for the Yuedao desktop application.
+It hosts release packages and update metadata only. Plugins published in the
+separate LaneLee20/yuedao-plugins repository are licensed there under MIT.
+This is NOT an open-source license. No source code is licensed by this file.
+
+1. Limited permission.
+   You may download, read and temporarily cache the files in this repository solely
+   for the purpose of receiving, verifying and installing official updates of
+   the Yuedao desktop application delivered by the application itself or by the project owner.
+
+2. All other rights reserved.
+   Without the prior written permission of the copyright holder, you may NOT:
+   (a) copy, modify, adapt, translate, merge, publish, distribute, sublicense, sell,
+       rent, lease or otherwise make the files available to any third party;
+   (b) reverse engineer, decompile, disassemble, unpack, repack or create derivative
+       works from the release packages, binary shards or metadata;
+   (c) remove, alter or obscure any copyright or proprietary notice;
+   (d) use the files, the project name or its logos to imply endorsement, affiliation
+       or an official status you do not have, or distribute modified or repackaged
+       builds under the same name.
+
+3. Ownership.
+   All copyright, patent, trademark and other rights in the files remain the sole
+   property of the copyright holder. No license or other right is granted by
+   implication, estoppel or otherwise, except as expressly stated in Section 1.
+
+4. No warranty.
+   THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE FILES OR THE USE
+   OR OTHER DEALINGS IN THE FILES.
+
+5. Termination.
+   Any use outside the scope of this license automatically terminates the limited
+   permission granted in Section 1, and the user must cease all use and delete all
+   copies of the files in their possession.
